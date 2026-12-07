@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="760" viewBox="0 0 1080 760"><title>From corporate information to investment research</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6A8194"/></marker></defs>
+<rect x="1" y="1" width="1078" height="758" rx="18" fill="#F7FAFC" stroke="#CDD9E2" stroke-width="1.3"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="28" y="33" font-size="14" font-weight="bold" fill="#496777" text-anchor="start" letter-spacing="1.6">M&amp;A RESEARCH / EMPIRICAL DESIGN</text>
+<text x="28" y="66" font-size="29" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">From corporate information to investment research</text>
+<text x="28" y="94" font-size="17" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Two linked questions: predictive information and economic value</text>
+<text x="28" y="132" font-size="15" font-weight="bold" fill="#496777" text-anchor="start" letter-spacing="1.3">01 / INFORMATION AND SAMPLE</text>
+<rect x="28" y="148" width="326" height="103" rx="9" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="191.0" y="178" font-size="20" font-weight="bold" fill="#233F55" text-anchor="middle" letter-spacing="0">Financial information</text>
+<text x="191.0" y="204" font-size="17" font-weight="normal" fill="#485E6D" text-anchor="middle" letter-spacing="0">Accounts · Market measures ·</text><text x="191.0" y="226" font-size="17" font-weight="normal" fill="#485E6D" text-anchor="middle" letter-spacing="0">Sector context</text>
+<rect x="377" y="148" width="326" height="103" rx="9" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="540.0" y="178" font-size="20" font-weight="bold" fill="#233F55" text-anchor="middle" letter-spacing="0">Ownership and filings</text>
+<text x="540.0" y="204" font-size="17" font-weight="normal" fill="#485E6D" text-anchor="middle" letter-spacing="0">Institutional holdings · Filing</text><text x="540.0" y="226" font-size="17" font-weight="normal" fill="#485E6D" text-anchor="middle" letter-spacing="0">sentiment</text>
+<rect x="726" y="148" width="326" height="103" rx="9" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="889.0" y="178" font-size="20" font-weight="bold" fill="#233F55" text-anchor="middle" letter-spacing="0">Sector-specific signals</text>
+<text x="889.0" y="204" font-size="17" font-weight="normal" fill="#485E6D" text-anchor="middle" letter-spacing="0">Software · Clinical trials · Patents</text>
+<path d="M191 251 V265 H540 V281" fill="none" stroke="#6A8194" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M540 251 V281" fill="none" stroke="#6A8194" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M889 251 V265 H540 V281" fill="none" stroke="#6A8194" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="125" y="283" width="830" height="90" rx="9" fill="#E7F1F1" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="540.0" y="313" font-size="20" font-weight="bold" fill="#233F55" text-anchor="middle" letter-spacing="0">Firm-quarter research panel</text>
+<text x="540.0" y="339" font-size="17" font-weight="normal" fill="#485E6D" text-anchor="middle" letter-spacing="0">Time-aligned features · Forward acquisition-announcement label</text>
+<text x="28" y="394" font-size="15" font-weight="bold" fill="#496777" text-anchor="start" letter-spacing="1.3">02 / MODELS</text>
+<rect x="28" y="407" width="502" height="102" rx="9" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="279.0" y="437" font-size="20" font-weight="bold" fill="#233F55" text-anchor="middle" letter-spacing="0">Econometric and regularised models</text>
+<text x="279.0" y="463" font-size="17" font-weight="normal" fill="#485E6D" text-anchor="middle" letter-spacing="0">Logistic regression · Ridge · Lasso · Elastic Net</text>
+<rect x="550" y="407" width="502" height="102" rx="9" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="801.0" y="437" font-size="20" font-weight="bold" fill="#233F55" text-anchor="middle" letter-spacing="0">Nonlinear modelling</text>
+<text x="801.0" y="463" font-size="17" font-weight="normal" fill="#485E6D" text-anchor="middle" letter-spacing="0">XGBoost · Alternative information sets · Interpretation</text>
+<path d="M540 373 V390 H279 V405" fill="none" stroke="#6A8194" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M540 373 V390 H801 V405" fill="none" stroke="#6A8194" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M279 509 V525 H540 V540" fill="none" stroke="#6A8194" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M801 509 V525 H540 V540" fill="none" stroke="#6A8194" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="150" y="542" width="780" height="76" rx="9" fill="#233F55" stroke="#233F55" stroke-width="1.3"/>
+<text x="540.0" y="572" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Walk-forward out-of-sample scores</text>
+<text x="540.0" y="598" font-size="17" font-weight="normal" fill="#DCEAF0" text-anchor="middle" letter-spacing="0">Expanding estimation windows · Purge · Within-window model selection</text>
+<path d="M540 618 V636 H279 V650" fill="none" stroke="#6A8194" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M540 618 V636 H801 V650" fill="none" stroke="#6A8194" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="28" y="637" font-size="15" font-weight="bold" fill="#496777" text-anchor="start" letter-spacing="1.3">03 / EVALUATION</text>
+<rect x="28" y="652" width="502" height="88" rx="9" fill="#356B73" stroke="#356B73" stroke-width="1.3"/>
+<text x="279.0" y="682" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Predictive evidence</text>
+<text x="279.0" y="708" font-size="17" font-weight="normal" fill="#DCEAF0" text-anchor="middle" letter-spacing="0">Ranking · Calibration · Statistical comparisons</text>
+<rect x="550" y="652" width="502" height="88" rx="9" fill="#356B73" stroke="#356B73" stroke-width="1.3"/>
+<text x="801.0" y="682" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Portfolio evidence</text>
+<text x="801.0" y="708" font-size="17" font-weight="normal" fill="#DCEAF0" text-anchor="middle" letter-spacing="0">Ranked cohorts · Costs · Factor-adjusted returns</text>
+</g></svg>

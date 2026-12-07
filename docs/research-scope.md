@@ -1,0 +1,7 @@
+# Research scope and limitations
+
+The work is an MSc Finance thesis, not a peer-reviewed journal publication or a software distribution. This companion presents the research questions, empirical design and evaluation methodology. It does not provide full replication capability: source datasets, mappings, fitted models, predictions and research code are excluded.
+
+Predictive performance is evaluated on historical annual out-of-sample windows. Financial performance is a historical simulation with modelled costs, not observed fills or realised investment returns. Predictive discrimination need not translate to superior portfolio outcomes. The historical experiment compares related model variants and selection widths; these are not independent validation samples. Multiple-testing corrections, short investment history, overlapping holdings, retrospective sector classification, information coverage and capacity constraints limit inference. The industrial comparison is not causal. See thesis §§4.1–4.3 and Research Brief pp. 4–5.
+
+The full thesis and Research Brief are included as PDF documents, alongside three selected Research Brief figures and interpretive context. No separate underlying datasets, benchmark files, fitted models, or replication code are distributed. Attribution does not confer redistribution permission. No new empirical modelling or independent replication has been performed for this repository presentation.

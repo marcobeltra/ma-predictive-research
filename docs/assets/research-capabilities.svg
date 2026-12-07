@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1130" viewBox="0 0 1080 1130"><title>From research design to economic evidence</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6A8194"/></marker></defs>
+<rect x="1" y="1" width="1078" height="1128" rx="18" fill="#F7FAFC" stroke="#CDD9E2" stroke-width="1.3"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="28" y="33" font-size="14" font-weight="bold" fill="#496777" text-anchor="start" letter-spacing="1.6">M&amp;A RESEARCH / CAPABILITY MAP</text>
+<text x="28" y="66" font-size="29" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">From research design to economic evidence</text>
+<text x="28" y="94" font-size="17" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Academic methodology and the questions it is designed to answer</text>
+<text x="48" y="130" font-size="18" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Research capability</text>
+<text x="621" y="130" font-size="18" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Evaluation design</text>
+<rect x="28" y="148" width="1024" height="44" rx="6" fill="#233F55" stroke="#233F55" stroke-width="1.3"/>
+<text x="48" y="177" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0">01  DATA AND EMPIRICAL DESIGN</text>
+<rect x="28" y="192" width="1024" height="130" rx="2" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="48" y="219" font-size="19" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Research universe</text>
+<text x="48" y="247" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Quarterly US-listed firm observations across technology,</text><text x="48" y="271" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">pharmaceuticals and industrials.</text>
+<text x="621" y="222" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Forward announcement labels; sector-aware</text><text x="621" y="246" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">information sets.</text>
+<path d="M600 205V309" stroke="#CDD9E2"/>
+<rect x="28" y="322" width="1024" height="130" rx="2" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="48" y="349" font-size="19" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Information timing</text>
+<text x="48" y="377" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Publication-date alignment and reporting lags; distinguish</text><text x="48" y="401" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">missing from inapplicable observations.</text>
+<text x="621" y="352" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Temporal design and documented data</text><text x="621" y="376" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">preparation.</text>
+<path d="M600 335V439" stroke="#CDD9E2"/>
+<rect x="28" y="465" width="1024" height="44" rx="6" fill="#356B73" stroke="#356B73" stroke-width="1.3"/>
+<text x="48" y="494" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0">02  PREDICTIVE MODELLING AND INFERENCE</text>
+<rect x="28" y="509" width="1024" height="130" rx="2" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="48" y="536" font-size="19" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Information value</text>
+<text x="48" y="564" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Nested feature specifications and comparisons of linear,</text><text x="48" y="588" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">regularised and nonlinear models.</text>
+<text x="621" y="539" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">ROC-AUC, PR-AUC and top-ranked precision;</text><text x="621" y="563" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">calibration.</text>
+<path d="M600 522V626" stroke="#CDD9E2"/>
+<rect x="28" y="639" width="1024" height="130" rx="2" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="48" y="666" font-size="19" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Statistical validation</text>
+<text x="48" y="694" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Expanding annual tests with a four-quarter purge;</text><text x="48" y="718" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">inner-window tuning.</text>
+<text x="621" y="669" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Paired resampling by quarter; model</text><text x="621" y="693" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">interpretation.</text>
+<path d="M600 652V756" stroke="#CDD9E2"/>
+<rect x="28" y="782" width="1024" height="44" rx="6" fill="#496777" stroke="#496777" stroke-width="1.3"/>
+<text x="48" y="811" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0">03  INVESTMENT RESEARCH AND EVALUATION</text>
+<rect x="28" y="826" width="1024" height="130" rx="2" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="48" y="853" font-size="19" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Portfolio construction</text>
+<text x="48" y="881" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Long-only, equal-weighted cohorts formed from</text><text x="48" y="905" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">prior-quarter rankings.</text>
+<text x="621" y="856" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Overlapping holding periods and modelled</text><text x="621" y="880" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">trading costs.</text>
+<path d="M600 839V943" stroke="#CDD9E2"/>
+<rect x="28" y="956" width="1024" height="130" rx="2" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<text x="48" y="983" font-size="19" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Economic interpretation</text>
+<text x="48" y="1011" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Benchmark-relative returns, risk exposures and five-factor</text><text x="48" y="1035" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">alpha; robustness across variants.</text>
+<text x="621" y="986" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Multiple-testing corrections and</text><text x="621" y="1010" font-size="18" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">counterfactual attribution.</text>
+<path d="M600 969V1073" stroke="#CDD9E2"/>
+<text x="28" y="1113" font-size="14" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Documented research methods, not a claim of public software replication or live investment performance.</text>
+</g></svg>

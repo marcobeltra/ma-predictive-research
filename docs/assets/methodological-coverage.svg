@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="725" viewBox="0 0 1080 725"><title>An empirical finance research framework</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6A8194"/></marker></defs>
+<rect x="1" y="1" width="1078" height="723" rx="18" fill="#F7FAFC" stroke="#CDD9E2" stroke-width="1.3"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="28" y="33" font-size="14" font-weight="bold" fill="#496777" text-anchor="start" letter-spacing="1.6">M&amp;A RESEARCH / METHODOLOGICAL COVERAGE</text>
+<text x="28" y="66" font-size="29" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">An empirical finance research framework</text>
+<text x="28" y="94" font-size="17" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Six complementary areas of the original MSc thesis</text>
+<rect x="28" y="117" width="503" height="172" rx="9" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<rect x="47" y="135" width="40" height="40" rx="8" fill="#E7F1F1" stroke="none" stroke-width="1.3"/>
+<g transform="translate(52,140)"><path d="M4 26V9 M4 26H28 M8 21L15 14L20 17L27 6 M22 6H27V11" stroke="#356B73" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="99" y="162" font-size="21" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">M&amp;A economics</text>
+<text x="48" y="196" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Acquisition incentives, control premia and</text><text x="48" y="221" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">sector-specific strategic assets motivate a</text><text x="48" y="246" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">forward-looking target signal.</text>
+<rect x="549" y="117" width="503" height="172" rx="9" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<rect x="568" y="135" width="40" height="40" rx="8" fill="#E7F1F1" stroke="none" stroke-width="1.3"/>
+<g transform="translate(573,140)"><path d="M4 5H26V25H4Z M4 12H26 M11 12V25 M19 12V25" stroke="#356B73" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="620" y="162" font-size="21" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Information construction</text>
+<text x="569" y="196" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Financial ratios, peer-relative measures,</text><text x="569" y="221" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">ownership, filing sentiment and sector-specific</text><text x="569" y="246" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">alternative information.</text>
+<rect x="28" y="307" width="503" height="172" rx="9" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<rect x="47" y="325" width="40" height="40" rx="8" fill="#E7F1F1" stroke="none" stroke-width="1.3"/>
+<g transform="translate(52,330)"><path d="M4 26V4 M4 26H28 M7 22L15 12L22 15L28 5 M13 6H20" stroke="#356B73" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="99" y="352" font-size="21" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Econometric modelling</text>
+<text x="48" y="386" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Logistic baselines, rare-event corrections,</text><text x="48" y="411" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">feature redundancy checks and regularised</text><text x="48" y="436" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">specifications.</text>
+<rect x="549" y="307" width="503" height="172" rx="9" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<rect x="568" y="325" width="40" height="40" rx="8" fill="#E7F1F1" stroke="none" stroke-width="1.3"/>
+<g transform="translate(573,330)"><path d="M5 8H25 M5 16H25 M5 24H25 M11 4V12 M20 12V20 M14 20V28" stroke="#356B73" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="620" y="352" font-size="21" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Machine learning</text>
+<text x="569" y="386" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Boosted decision trees, hyperparameter</text><text x="569" y="411" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">selection, nonlinear relationships and</text><text x="569" y="436" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Shapley-value interpretation.</text>
+<rect x="28" y="497" width="503" height="172" rx="9" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<rect x="47" y="515" width="40" height="40" rx="8" fill="#E7F1F1" stroke="none" stroke-width="1.3"/>
+<g transform="translate(52,520)"><path d="M15 3L26 8V17Q26 24 15 28Q4 24 4 17V8Z M9 15L13 19L21 11" stroke="#356B73" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="99" y="542" font-size="21" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Empirical validation</text>
+<text x="48" y="576" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Expanding-window tests, forward-label purge,</text><text x="48" y="601" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">ranking and calibration metrics, paired quarter</text><text x="48" y="626" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">resampling.</text>
+<rect x="549" y="497" width="503" height="172" rx="9" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.3"/>
+<rect x="568" y="515" width="40" height="40" rx="8" fill="#E7F1F1" stroke="none" stroke-width="1.3"/>
+<g transform="translate(573,520)"><path d="M4 26H28 M8 23V17H12V23 M15 23V10H19V23 M22 23V5H26V23" stroke="#356B73" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="620" y="542" font-size="21" font-weight="bold" fill="#233F55" text-anchor="start" letter-spacing="0">Asset pricing &amp; portfolios</text>
+<text x="569" y="576" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Rank-based long-only cohorts, modelled trading</text><text x="569" y="601" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">costs, benchmark comparisons and five-factor</text><text x="569" y="626" font-size="19" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">attribution.</text>
+<text x="28" y="709" font-size="15" font-weight="normal" fill="#485E6D" text-anchor="start" letter-spacing="0">Scope: documented thesis methods; no proprietary data or empirical outputs reproduced.</text>
+</g></svg>

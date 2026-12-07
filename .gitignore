@@ -1,0 +1,22 @@
+# Excluded private and replication material
+*.pdf
+*.docx
+*.xlsx
+*.csv
+*.parquet
+*.db
+*.duckdb
+*.ipynb
+*.py
+*.zip
+.env*
+/private/
+/data/
+/research/
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Explicit publication PDF allowlist
+!/docs/publications/Marco_Beltramin_MSc_Thesis_2026.pdf
+!/docs/publications/Marco_Beltramin_Research_Brief_2026.pdf

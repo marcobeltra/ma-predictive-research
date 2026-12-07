@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If citing this research portfolio, please distinguish it from the underlying MSc thesis."
+title: "Predictive Modeling of M&A Transactions: A Comparative Analysis of Traditional Econometric Techniques and Machine Learning with the Integration of Alternative Data"
+version: "1.3"
+authors:
+  - family-names: Beltramin
+    given-names: Marco
+abstract: "A research portfolio including the English-language edition and research brief of the 2026 MSc Finance thesis on acquisition target prediction and historical portfolio evaluation; no underlying dataset or replication software is distributed."
+preferred-citation:
+  type: thesis
+  title: "Predictive Modeling of M&A Transactions: A Comparative Analysis of Traditional Econometric Techniques and Machine Learning with the Integration of Alternative Data"
+  authors:
+    - family-names: Beltramin
+      given-names: Marco
+  institution:
+    name: Bocconi University
+  year: 2026
